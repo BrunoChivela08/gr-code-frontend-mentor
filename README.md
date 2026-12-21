@@ -7,7 +7,7 @@ Esta é a minha solução para o desafio [QR code component challenge no Fronten
 ### Links
 
 - **URL da Solução:** [https://github.com/BrunoChivela08/gr-code-frontend-mentor]
-- **Site ao Vivo (Deploy):** [Adicione o link do GitHub Pages ou Vercel, se publicar]
+- **Site ao Vivo (Deploy):** (https://brunochivela08.github.io/gr-code-frontend-mentor/)
 
 ### Tecnologias Utilizadas
 
